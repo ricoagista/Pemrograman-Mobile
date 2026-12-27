@@ -15,6 +15,7 @@ Pemrograman-Mobile/
 ├── modul_4/   → Database & Autentikasi
 ├── modul_5/   → Device Access
 ├── modul_6/   → Push Notification
+├── UAP/       → Ujian Akhir Praktikum
 └── Tugas/     → Tugas Praktikum / Final Project
 ```
 
@@ -30,7 +31,8 @@ Pemrograman-Mobile/
 | [Modul 3](./modul_3/) | Pemrograman Asynchronous & API Call | • `Modul 3 - Pemrograman Asynchronous & API Call.pdf`<br>• [`codelab/`](./modul_3/codelab/) (Project Expo React Native) |
 | [Modul 4](./modul_4/) | Database & Autentikasi | • `Modul 4 - Database & Autentikasi.pdf`<br>• [`Codelab/`](./modul_4/Codelab/) (Project Expo React Native — Supabase Auth, SecureVault, schema.sql) |
 | [Modul 5](./modul_5/) | Device Access | • `Modul 5 - Device Access.pdf`<br>• [`Codelab/`](./modul_5/Codelab/) (Project Expo React Native — camera, document picker, location, device) |
-| [Modul 6](./modul_6/) | Push Notification | • `Modul 6 - Push Notification.pdf` |
+| [Modul 6](./modul_6/) | Push Notification | • `Modul 6 - Push Notification.pdf`<br>• [`Codelab/`](./modul_6/Codelab/) (Project Expo Push Notification — lokal notification, expo-notifications) |
+| [UAP]       | Ujian Akhir Praktikum | • `Modul UAP.pdf` |
 
 ---
 

@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Codelab",
+    "slug": "codelab",
+    "version": "1.0.0",
+    "scheme": "codelab",
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.ricoagista.codelab6",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "82c85cba-16db-4271-9e8f-1d2c07ef4e6e"
+      }
+    },
+    "owner": "ricoagistas-team"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "621378843872",
+    "project_id": "com-ricoagista-codelab6",
+    "storage_bucket": "com-ricoagista-codelab6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621378843872:android:08a8a2d6f17376d2e48c85",
+        "android_client_info": {
+          "package_name": "com.ricoagista.codelab6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJL2vhb2d-LcOaMKXdX424LVGwfQtWcLc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
