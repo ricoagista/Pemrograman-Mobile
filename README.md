@@ -32,7 +32,7 @@ Pemrograman-Mobile/
 | [Modul 4](./modul_4/) | Database & Autentikasi | • `Modul 4 - Database & Autentikasi.pdf`<br>• [`Codelab/`](./modul_4/Codelab/) (Project Expo React Native — Supabase Auth, SecureVault, schema.sql) |
 | [Modul 5](./modul_5/) | Device Access | • `Modul 5 - Device Access.pdf`<br>• [`Codelab/`](./modul_5/Codelab/) (Project Expo React Native — camera, document picker, location, device) |
 | [Modul 6](./modul_6/) | Push Notification | • `Modul 6 - Push Notification.pdf`<br>• [`Codelab/`](./modul_6/Codelab/) (Project Expo Push Notification — lokal notification, expo-notifications) |
-| [UAP]       | Ujian Akhir Praktikum | • `Modul UAP.pdf` |
+| [UAP](./UAP/) | Ujian Akhir Praktikum | • `Modul UAP - Ujian Akhir Praktikum.pdf`<br>• [`README.md`](./UAP/README.md) |
 
 ---
 
