@@ -1,24 +1,57 @@
 # Modul 6 — Push Notification
 
-README ini menjelaskan materi dan berkas pada folder **modul_6**.
+Dokumentasi detail **Pemrograman Mobile** untuk folder `modul_6/`.
 
 ## Daftar Isi
 
 - [Tujuan](#tujuan)
-- [Isi Folder](#isi-folder)
+- [Materi dan Isi Folder](#materi-dan-isi-folder)
+- [Persiapan](#persiapan)
+- [Cara Menggunakan](#cara-menggunakan)
+- [Struktur Praktik](#struktur-praktik)
 - [Catatan](#catatan)
 
 ## Tujuan
 
-Materi pada bagian ini membahas **Push Notification** sesuai praktikum. Gunakan PDF sebagai referensi utama dan berkas latihan/proyek sebagai contoh implementasi.
+Bagian ini membahas **Push Notification**. Baca PDF terlebih dahulu, kemudian gunakan file latihan, codelab, demo, atau notebook untuk mengikuti praktik secara bertahap.
 
-## Isi Folder
+## Materi dan Isi Folder
 
-- `Codelab`
-- `Modul 6 - Push Notification.pdf`
+- [`Codelab`](./Codelab)
+- [`Modul 6 - Push Notification.pdf`](./Modul%206%20-%20Push%20Notification.pdf)
+
+## Persiapan
+
+Gunakan Node.js, npm, Expo CLI/Expo Go, dan Android Studio atau emulator.
+
+## Cara Menggunakan
+
+1. Masuk ke folder `Codelab/` jika tersedia.
+2. Pasang dependency:
+
+```bash
+npm install
+```
+
+3. Jalankan Expo:
+
+```bash
+npx expo start
+```
+
+4. Tekan `a` untuk Android, `i` untuk iOS, atau `w` untuk web. Alternatifnya, pindai QR code menggunakan Expo Go.
+5. Jangan commit `.env`, credential, atau folder dependency hasil instalasi.
+
+## Struktur Praktik
+
+- **Materi PDF**: teori, tujuan, dan instruksi praktikum.
+- **Codelab/Assignment**: latihan yang dikerjakan mengikuti langkah modul.
+- **Demo**: contoh implementasi atau hasil demonstrasi.
+- **UAP**: materi dan berkas ujian akhir praktikum.
 
 ## Catatan
 
-- Jalankan atau buka berkas sesuai ekstensi dan tools yang digunakan pada mata kuliah.
-- Berkas konfigurasi lokal dan dependency tidak perlu di-commit.
-- Detail khusus proyek tersedia pada README di dalam subfolder proyek jika ada.
+- Gunakan nama file dan folder sesuai struktur repository.
+- Simpan hasil kerja pada salinan file, bukan pada materi asli.
+- Jangan memasukkan `.env`, credential, `node_modules`, `vendor`, cache, atau log runtime ke repository.
+- Jika sebuah subfolder memiliki README sendiri, README tersebut menjadi panduan paling spesifik untuk proyeknya.

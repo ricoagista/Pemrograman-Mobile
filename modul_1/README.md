@@ -1,24 +1,57 @@
 # Modul 1 — Sintaks dan UI Dasar
 
-README ini menjelaskan materi dan berkas pada folder **modul_1**.
+Dokumentasi detail **Pemrograman Mobile** untuk folder `modul_1/`.
 
 ## Daftar Isi
 
 - [Tujuan](#tujuan)
-- [Isi Folder](#isi-folder)
+- [Materi dan Isi Folder](#materi-dan-isi-folder)
+- [Persiapan](#persiapan)
+- [Cara Menggunakan](#cara-menggunakan)
+- [Struktur Praktik](#struktur-praktik)
 - [Catatan](#catatan)
 
 ## Tujuan
 
-Materi pada bagian ini membahas **Sintaks dan UI Dasar** sesuai praktikum. Gunakan PDF sebagai referensi utama dan berkas latihan/proyek sebagai contoh implementasi.
+Bagian ini membahas **Sintaks dan UI Dasar**. Baca PDF terlebih dahulu, kemudian gunakan file latihan, codelab, demo, atau notebook untuk mengikuti praktik secara bertahap.
 
-## Isi Folder
+## Materi dan Isi Folder
 
-- `Modul 1 - Sintaks & UI Dasar.pdf`
-- `codelab`
+- [`Modul 1 - Sintaks & UI Dasar.pdf`](./Modul%201%20-%20Sintaks%20&%20UI%20Dasar.pdf)
+- [`codelab`](./codelab)
+
+## Persiapan
+
+Gunakan Node.js, npm, Expo CLI/Expo Go, dan Android Studio atau emulator.
+
+## Cara Menggunakan
+
+1. Masuk ke folder `Codelab/` jika tersedia.
+2. Pasang dependency:
+
+```bash
+npm install
+```
+
+3. Jalankan Expo:
+
+```bash
+npx expo start
+```
+
+4. Tekan `a` untuk Android, `i` untuk iOS, atau `w` untuk web. Alternatifnya, pindai QR code menggunakan Expo Go.
+5. Jangan commit `.env`, credential, atau folder dependency hasil instalasi.
+
+## Struktur Praktik
+
+- **Materi PDF**: teori, tujuan, dan instruksi praktikum.
+- **Codelab/Assignment**: latihan yang dikerjakan mengikuti langkah modul.
+- **Demo**: contoh implementasi atau hasil demonstrasi.
+- **UAP**: materi dan berkas ujian akhir praktikum.
 
 ## Catatan
 
-- Jalankan atau buka berkas sesuai ekstensi dan tools yang digunakan pada mata kuliah.
-- Berkas konfigurasi lokal dan dependency tidak perlu di-commit.
-- Detail khusus proyek tersedia pada README di dalam subfolder proyek jika ada.
+- Gunakan nama file dan folder sesuai struktur repository.
+- Simpan hasil kerja pada salinan file, bukan pada materi asli.
+- Jangan memasukkan `.env`, credential, `node_modules`, `vendor`, cache, atau log runtime ke repository.
+- Jika sebuah subfolder memiliki README sendiri, README tersebut menjadi panduan paling spesifik untuk proyeknya.
