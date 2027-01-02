@@ -1,68 +1,29 @@
-# 📱 Pemrograman Mobile
+# Pemrograman Mobile
 
-Dokumentasi pembelajaran praktikum mata kuliah **Pemrograman Mobile**. Repository ini berisi modul praktikum, tugas, dan pengembangan aplikasi mobile berbasis React Native & Expo.
+Dokumentasi praktikum dan materi pembelajaran. Setiap modul memiliki README tersendiri yang menjelaskan topik, isi folder, dan cara menggunakan materi.
 
-## 📚 Daftar Isi
+## Daftar Isi
 
-- [Struktur Repository](#-struktur-repository)
-- [Daftar Modul](#-daftar-modul)
-  - [Modul 0](./modul_0/)
-  - [Modul 1](./modul_1/)
-  - [Modul 2](./modul_2/)
-  - [Modul 3](./modul_3/)
-  - [Modul 4](./modul_4/)
-  - [Modul 5](./modul_5/)
-  - [Modul 6](./modul_6/)
-  - [UAP](./UAP/)
-- [Tugas](#-tugas)
-- [Tools](#-tools)
+- [Struktur Repository](#struktur-repository)
+- [Daftar Modul](#daftar-modul)
 
----
+## Struktur Repository
 
-## 📁 Struktur Repository
+Materi disusun berdasarkan urutan modul. Folder `UAP/` berisi materi dan proyek Ujian Akhir Praktikum.
 
-```
-Pemrograman-Mobile/
-├── modul_0/   → Setup Dasar React Native & Expo
-├── modul_1/   → Sintaks & UI Dasar
-├── modul_2/   → State, Hooks, & Navigasi Page
-├── modul_3/   → Pemrograman Asynchronous & API Call
-├── modul_4/   → Database & Autentikasi
-├── modul_5/   → Device Access
-├── modul_6/   → Push Notification
-├── UAP/       → Ujian Akhir Praktikum
-└── Tugas/     → Tugas Praktikum / Final Project
-```
+## Daftar Modul
 
----
+| Modul | Topik | Dokumentasi |
+|---|---|---|
+| [Modul 0](./modul_0/README.md) | Setup Dasar React Native dan Expo | [README](./modul_0/README.md) |
+| [Modul 1](./modul_1/README.md) | Sintaks dan UI Dasar | [README](./modul_1/README.md) |
+| [Modul 2](./modul_2/README.md) | State, Hooks, dan Navigasi Page | [README](./modul_2/README.md) |
+| [Modul 3](./modul_3/README.md) | Pemrograman Asynchronous dan API Call | [README](./modul_3/README.md) |
+| [Modul 4](./modul_4/README.md) | Database dan Autentikasi | [README](./modul_4/README.md) |
+| [Modul 5](./modul_5/README.md) | Device Access | [README](./modul_5/README.md) |
+| [Modul 6](./modul_6/README.md) | Push Notification | [README](./modul_6/README.md) |
+| [UAP](./UAP/README.md) | Ujian Akhir Praktikum | [README](./UAP/README.md) |
 
-## 📖 Daftar Modul
+## Catatan
 
-| Modul | Topik | Materi / File |
-|-------|-------|---------------|
-| [Modul 0](./modul_0/) | Setup Dasar | • `Modul 0 - Setup Dasar.pdf` |
-| [Modul 1](./modul_1/) | Sintaks & UI Dasar | • `Modul 1 - Sintaks & UI Dasar.pdf`<br>• [`codelab/`](./modul_1/codelab/) (Project Expo React Native) |
-| [Modul 2](./modul_2/) | State, Hooks, & Navigasi Page | • `Modul 2 - State, Hooks, & Navigasi Page.pdf`<br>• [`codelab-1/`](./modul_2/codelab-1/) (Project Expo React Native)<br>• [`codelab-2/`](./modul_2/codelab-2/) (Project Expo React Native) |
-| [Modul 3](./modul_3/) | Pemrograman Asynchronous & API Call | • `Modul 3 - Pemrograman Asynchronous & API Call.pdf`<br>• [`codelab/`](./modul_3/codelab/) (Project Expo React Native) |
-| [Modul 4](./modul_4/) | Database & Autentikasi | • `Modul 4 - Database & Autentikasi.pdf`<br>• [`Codelab/`](./modul_4/Codelab/) (Project Expo React Native — Supabase Auth, SecureVault, schema.sql) |
-| [Modul 5](./modul_5/) | Device Access | • `Modul 5 - Device Access.pdf`<br>• [`Codelab/`](./modul_5/Codelab/) (Project Expo React Native — camera, document picker, location, device) |
-| [Modul 6](./modul_6/) | Push Notification | • `Modul 6 - Push Notification.pdf`<br>• [`Codelab/`](./modul_6/Codelab/) (Project Expo Push Notification — lokal notification, expo-notifications) |
-| [UAP](./UAP/) | Ujian Akhir Praktikum | • `Modul UAP - Ujian Akhir Praktikum.pdf`<br>• [`README.md`](./UAP/README.md) |
-
----
-
-## 📝 Tugas
-
-Dokumentasi tugas asistensi, kaji ulang praktikum, atau final project.
-
-| Tugas | Deskripsi |
-|-------|-----------|
-| [Tugas](./Tugas/) | Tugas Praktikum Pemrograman Mobile |
-
----
-
-## 🛠️ Tools
-
-- **Framework:** React Native & Expo
-- **Bahasa:** JavaScript / TypeScript
-- **Runtime & Tools:** Node.js, Expo Go, Android Studio / Emulator, VS Code
+README root ini hanya memberikan gambaran umum. Penjelasan detail setiap modul tersedia pada README masing-masing folder.
